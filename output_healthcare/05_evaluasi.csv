@@ -1,0 +1,4 @@
+model,acc_train,acc_test,precision_macro,recall_macro,f1_macro,roc_auc_ovr
+Baseline (dummy stratified),0.1664,0.1697,0.1696,0.1698,0.1696,0.5018
+Random Forest (sebelum tuning),0.9977,0.2907,0.291,0.2907,0.2907,0.604
+Random Forest (setelah tuning),1.0,0.2884,0.2886,0.2884,0.2884,0.6322

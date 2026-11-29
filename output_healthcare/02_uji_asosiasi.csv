@@ -1,0 +1,11 @@
+fitur,uji,statistik,p_value,signifikan_(p<0.05)
+gender,Chi-square,1.2018,0.9447,False
+blood_type,Chi-square,34.8202,0.4768,False
+insurance_provider,Chi-square,14.4782,0.8054,False
+admission_type,Chi-square,19.3382,0.0362,True
+test_results,Chi-square,13.2551,0.2098,False
+medication,Chi-square,20.6009,0.4209,False
+age,ANOVA,0.6397,0.6694,False
+billing_amount,ANOVA,2.1592,0.0556,False
+room_number,ANOVA,0.8652,0.5035,False
+length_of_stay,ANOVA,1.1635,0.3244,False

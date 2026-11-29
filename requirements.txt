@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas
+numpy
+scikit-learn  # GANTI dengan versi lokalmu, mis. scikit-learn==1.5.2 (cek: pip show scikit-learn)
+joblib

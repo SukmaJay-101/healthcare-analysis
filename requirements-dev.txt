@@ -1,0 +1,9 @@
+# Untuk menjalankan crisp_dm_healthcare.py (training)
+pandas
+numpy
+scikit-learn  # GANTI dengan versi lokalmu, mis. scikit-learn==1.5.2 (cek: pip show scikit-learn)
+scipy
+matplotlib
+seaborn
+joblib
+kagglehub

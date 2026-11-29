@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# dataset mentah tidak perlu di-commit (unduh dari Kaggle)
+healthcare_dataset.csv

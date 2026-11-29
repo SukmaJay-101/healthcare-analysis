@@ -1,0 +1,13 @@
+,importance
+admission_type,0.0228
+blood_type,0.0081
+test_results,0.007
+admission_dayofweek,0.0062
+billing_amount,0.006
+insurance_provider,0.0059
+admission_month,0.0042
+length_of_stay,0.003
+age,0.0024
+billing_per_day,0.0016
+admission_year,0.0015
+gender,-0.0015
